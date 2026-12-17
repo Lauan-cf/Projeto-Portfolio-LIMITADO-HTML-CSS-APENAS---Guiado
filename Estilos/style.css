@@ -1,0 +1,35 @@
+@charset "UTF-8";
+
+*, html
+{
+    margin: 0;
+}
+
+body
+{
+    display: grid;
+    grid-template-rows: 1fr 6fr 1fr;
+}
+
+header
+{
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: flex-end;
+    align-items: center;
+    background-color: #006AFB;
+    width: 100vw;
+    height: 50px;
+}
+
+.material-symbols-outlined
+{
+    font-variation-settings: "FILL" 1;
+    color:white;
+    margin: 0px 15px;
+}
+
+article
+{
+    
+}
