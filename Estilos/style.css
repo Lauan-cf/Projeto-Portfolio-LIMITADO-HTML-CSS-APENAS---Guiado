@@ -5,6 +5,21 @@
     margin: 0;
 }
 
+:root
+{
+   --azul: #006AFB;
+   --branco: #FCFEFE;
+   --cinza: #F0F3F0;
+   
+}
+
+:root.dark-mode
+{
+    --azul: #FC4A1C;
+    --branco: #222422;
+    --cinza: #1A1C1A;
+}
+
 body
 {
     display: grid;
@@ -17,7 +32,7 @@ header
     flex-flow: row nowrap;
     justify-content: flex-end;
     align-items: center;
-    background-color: #006AFB;
+    background-color: var(--azul);
     width: 100vw;
     height: 50px;
 }
@@ -25,8 +40,9 @@ header
 .material-symbols-outlined
 {
     font-variation-settings: "FILL" 1;
-    color:white;
+    color: var(--branco);
     margin: 0px 15px;
+    cursor: pointer;
 }
 
 article
