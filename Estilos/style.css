@@ -20,14 +20,20 @@
     --cinza: #1A1C1A;
 }
 
+body
+{
+    display: flex;
+    flex-flow: column wrap;
+    background-color: var(--cinza);
+    min-height: 100vh;
+}
+
 main
 {
     display: grid;
-    height: 100%;
-    width: 100%;
     grid-template-columns: 1fr 6fr 1fr;
     grid-template-rows: auto 1fr 1fr 1fr;
-    background-color: var(--cinza);
+    align-content: start;
     row-gap: 20px;
 }
 
