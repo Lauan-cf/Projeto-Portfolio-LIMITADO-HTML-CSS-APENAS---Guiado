@@ -41,7 +41,7 @@ article.ficha
 {
   grid-area: 1 / 2 / 2 / 3;
   background-color: var(--branco);
-  border-radius: 10px;
+  border-radius: 0px 0px 10px 10px;
   padding: 10px;
 }
 
@@ -62,4 +62,24 @@ header
     color: var(--branco);
     margin: 0px 15px;
     cursor: pointer;
+}
+
+div#perfil
+{
+    background: black url(../imagens/guanabara-perfil.jpg) center center / cover no-repeat;
+    height: 100%;
+    width: 100%;
+    border-radius: 50%;
+    box-sizing: border-box;
+    border: 5px solid white;
+}
+
+div#borda-perfil
+{
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    border: 5px solid var(--azul);
+    overflow: hidden;
+    margin: auto;
 }
